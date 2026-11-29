@@ -8,7 +8,7 @@
 [![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-3B82F6.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-22C55E.svg)](LICENSE)
 [![Live demo: RunCtrl Studio](https://img.shields.io/badge/Live%20demo-RunCtrl%20Studio-6C7CFF.svg)](https://runctrl-studio.pages.dev)
-<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) — added after the first release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24618647.svg)](https://doi.org/10.5281/zenodo.24618647)
 
 LoanLapse captures a failure mode that ordinary, step-level guardrails miss: an agentic workflow where
 **every individual step passes its own check, yet the workflow as a whole takes an unsound action.**
@@ -244,7 +244,8 @@ If you use LoanLapse, please cite:
   author       = {Kundeti, Pavan Kumar and Grandhi, Sri Sai Charith and Gupta, Rajesh and Kumar, Sumit},
   year         = {2026},
   howpublished = {Hugging Face Datasets and GitHub},
-  note         = {Archival DOI to be added upon release}
+  doi          = {10.5281/zenodo.24618647},
+  note         = {Archived on Zenodo; concept DOI resolves to the latest version}
 }
 ```
 
